@@ -1,0 +1,2 @@
+smb_lab_user01
+smb_lab_user02

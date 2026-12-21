@@ -1,0 +1,10 @@
+# Evidências locais e arquivos temporários
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Nunca versionar segredos ou credenciais reais
+.env
+*.pem
+*.key
